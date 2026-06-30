@@ -1,9 +1,9 @@
 # swiss-french-school
 
 ## Echange 20 ¦ Speexx 15: Prenoms ¦ Speexx 16: Déjeuner
-### Vocabulaire
+### [Vocabulaire](./20-v-1) 
 
-### Grammaire
+### [Grammaire](./20-g-1)
 #### Les pronoms personnels toniques
 #### Les pronoms compleméents d`object direct
 #### Les pronoms compléments d`object indirect
